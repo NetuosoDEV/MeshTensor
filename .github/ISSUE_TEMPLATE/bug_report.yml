@@ -1,0 +1,35 @@
+name: Reproducible bug
+description: Report an unexpected result in the SDK, CLI or an example.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use a small, shareable example. Remove private paths and metadata.
+        A short JSON recipe or Python generator is usually better than a full asset.
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the exact command or Python call and a minimal input.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Include the error message or a description of the incorrect data.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: OS, MeshTensor, Python, NumPy and PyTorch if applicable.
+    validations:
+      required: true

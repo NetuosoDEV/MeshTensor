@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meshtensor-format"
+version = "0.2.0"
+description = "MeshTensor: compact, inspectable instanced scenes, triangle meshes and typed ML columns"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.scripts]
+mten = "meshtensor.cli:main"
+
+[tool.setuptools]
+packages = ["meshtensor"]
+
+[tool.setuptools.package-data]
+meshtensor = ["relay.json", "trash_bin.json"]

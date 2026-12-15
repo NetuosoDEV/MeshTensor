@@ -1,0 +1,383 @@
+{
+  "schema": "mten.scene-recipe/1",
+  "name": "Bin street",
+  "labels": [
+    "street",
+    "instancing"
+  ],
+  "meshes": {
+    "trash_bin": {
+      "schema": "mten.recipe/1",
+      "name": "Street bin",
+      "labels": [
+        "trash_bin",
+        "municipal",
+        "wheelie_bin"
+      ],
+      "parts": [
+        {
+          "id": "body",
+          "shape": "box",
+          "size": [
+            0.58,
+            0.82,
+            0.6
+          ],
+          "at": [
+            0,
+            0.51,
+            0
+          ],
+          "color": "#168778"
+        },
+        {
+          "id": "ridge",
+          "shape": "box",
+          "size": [
+            0.62,
+            0.085,
+            0.64
+          ],
+          "at": [
+            0,
+            0.885,
+            0
+          ],
+          "color": "#0D665F"
+        },
+        {
+          "id": "lid",
+          "shape": "box",
+          "size": [
+            0.67,
+            0.085,
+            0.7
+          ],
+          "at": [
+            0,
+            0.969,
+            0.015
+          ],
+          "color": "#FFB72B"
+        },
+        {
+          "id": "grip",
+          "shape": "box",
+          "size": [
+            0.27,
+            0.04,
+            0.1
+          ],
+          "at": [
+            0,
+            1.027,
+            0.235
+          ],
+          "color": "#1F3638"
+        },
+        {
+          "id": "hinge",
+          "shape": "cylinder",
+          "segments": 12,
+          "size": [
+            0.075,
+            0.69,
+            0.075
+          ],
+          "at": [
+            0,
+            0.93,
+            -0.32
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ],
+          "color": "#24434B"
+        },
+        {
+          "id": "wheel_l",
+          "shape": "cylinder",
+          "segments": 16,
+          "size": [
+            0.22,
+            0.075,
+            0.22
+          ],
+          "at": [
+            -0.308,
+            0.11,
+            -0.21
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ],
+          "color": "#293647"
+        },
+        {
+          "id": "wheel_r",
+          "shape": "cylinder",
+          "segments": 16,
+          "size": [
+            0.22,
+            0.075,
+            0.22
+          ],
+          "at": [
+            0.308,
+            0.11,
+            -0.21
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ],
+          "color": "#293647"
+        },
+        {
+          "id": "axle",
+          "shape": "cylinder",
+          "segments": 12,
+          "size": [
+            0.086,
+            0.7,
+            0.086
+          ],
+          "at": [
+            0,
+            0.11,
+            -0.21
+          ],
+          "rotation": [
+            0,
+            0,
+            90
+          ],
+          "color": "#B2C4CE"
+        },
+        {
+          "id": "sticker",
+          "shape": "box",
+          "size": [
+            0.245,
+            0.2,
+            0.008
+          ],
+          "at": [
+            0,
+            0.64,
+            0.302
+          ],
+          "color": "#ECF6E2"
+        },
+        {
+          "id": "label",
+          "shape": "box",
+          "size": [
+            0.155,
+            0.044,
+            0.008
+          ],
+          "at": [
+            0,
+            0.64,
+            0.307
+          ],
+          "color": "#20786D"
+        },
+        {
+          "id": "leg_l",
+          "shape": "box",
+          "size": [
+            0.065,
+            0.11,
+            0.11
+          ],
+          "at": [
+            -0.225,
+            0.055,
+            0.2
+          ],
+          "color": "#145A58"
+        },
+        {
+          "id": "leg_r",
+          "shape": "box",
+          "size": [
+            0.065,
+            0.11,
+            0.11
+          ],
+          "at": [
+            0.225,
+            0.055,
+            0.2
+          ],
+          "color": "#145A58"
+        }
+      ]
+    }
+  },
+  "instances": [
+    {
+      "mesh_id": "trash_bin",
+      "pos": [
+        -1.7,
+        0,
+        5.0
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "mesh_id": "trash_bin",
+      "pos": [
+        1.7,
+        0,
+        5.0
+      ],
+      "rot": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "mesh_id": "trash_bin",
+      "pos": [
+        -1.7,
+        0,
+        3.0
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "mesh_id": "trash_bin",
+      "pos": [
+        1.7,
+        0,
+        3.0
+      ],
+      "rot": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "mesh_id": "trash_bin",
+      "pos": [
+        -1.7,
+        0,
+        1.0
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "mesh_id": "trash_bin",
+      "pos": [
+        1.7,
+        0,
+        1.0
+      ],
+      "rot": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "mesh_id": "trash_bin",
+      "pos": [
+        -1.7,
+        0,
+        -1.0
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "mesh_id": "trash_bin",
+      "pos": [
+        1.7,
+        0,
+        -1.0
+      ],
+      "rot": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "mesh_id": "trash_bin",
+      "pos": [
+        -1.7,
+        0,
+        -3.0
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "mesh_id": "trash_bin",
+      "pos": [
+        1.7,
+        0,
+        -3.0
+      ],
+      "rot": [
+        0,
+        -90,
+        0
+      ]
+    },
+    {
+      "mesh_id": "trash_bin",
+      "pos": [
+        -1.7,
+        0,
+        -5.0
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ]
+    },
+    {
+      "mesh_id": "trash_bin",
+      "pos": [
+        1.7,
+        0,
+        -5.0
+      ],
+      "rot": [
+        0,
+        -90,
+        0
+      ]
+    }
+  ]
+}

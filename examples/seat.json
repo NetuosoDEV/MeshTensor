@@ -1,0 +1,9 @@
+{
+  "schema": "mten.recipe/1",
+  "name": "Two-piece stool",
+  "labels": ["furniture", "stool"],
+  "parts": [
+    {"id":"base","shape":"cylinder","size":[0.26,0.4,0.26],"at":[0,0.2,0],"color":"#1F7588"},
+    {"id":"top","shape":"cylinder","size":[0.38,0.05,0.38],"at":[0,0.425,0],"color":"#FABE4B"}
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "mten.recipe/1",
+  "name": "Relay",
+  "description": "A desk robot with a dark visor, two amber eyes and a tilted antenna.",
+  "labels": ["robot", "toy", "static"],
+  "parts": [
+    {"id":"left_boot",  "shape":"box", "size":[0.42,0.18,0.62], "at":[-0.26,0.09,0.05], "color":"#1A3551"},
+    {"id":"right_boot", "shape":"box", "size":[0.42,0.18,0.62], "at":[0.26,0.09,0.05],  "color":"#1A3551"},
+    {"id":"body", "shape":"box", "size":[0.86,0.65,0.55], "at":[0,0.495,0], "color":"#16A6A4"},
+    {"id":"panel", "shape":"box", "size":[0.54,0.3,0.04], "at":[0,0.51,0.286], "color":"#19344F"},
+    {"id":"status", "shape":"box", "size":[0.34,0.068,0.02], "at":[0,0.52,0.315], "color":"#FFBC3E"},
+    {"id":"left_arm", "shape":"cylinder", "size":[0.21,0.54,0.21], "at":[-0.56,0.52,0], "rotation":[-10,0,-18], "color":"#D7E4E5"},
+    {"id":"right_arm","shape":"cylinder", "size":[0.21,0.54,0.21], "at":[0.56,0.52,0], "rotation":[-10,0,18], "color":"#D7E4E5"},
+    {"id":"left_hand", "shape":"sphere", "size":[0.25,0.25,0.25], "at":[-0.65,0.24,0.05], "color":"#19415B"},
+    {"id":"right_hand","shape":"sphere", "size":[0.25,0.25,0.25], "at":[0.65,0.24,0.05], "color":"#19415B"},
+    {"id":"neck", "shape":"cylinder", "size":[0.45,0.14,0.45], "at":[0,0.86,0], "color":"#1A3551"},
+    {"id":"head", "shape":"box", "size":[1.15,0.69,0.73], "at":[0,1.24,0], "color":"#ECF2ED"},
+    {"id":"visor", "shape":"box", "size":[0.95,0.445,0.08], "at":[0,1.24,0.392], "color":"#142D44"},
+    {"id":"left_eye", "shape":"sphere", "size":[0.155,0.227,0.1], "at":[-0.217,1.25,0.445], "color":"#FFBA36"},
+    {"id":"right_eye","shape":"sphere", "size":[0.155,0.227,0.1], "at":[0.217,1.25,0.445], "color":"#FFBA36"},
+    {"id":"ear_l", "shape":"cylinder", "size":[0.34,0.14,0.34], "at":[-0.625,1.245,0], "rotation":[0,0,90], "color":"#16A6A4"},
+    {"id":"ear_r", "shape":"cylinder", "size":[0.34,0.14,0.34], "at":[0.625,1.245,0], "rotation":[0,0,90], "color":"#16A6A4"},
+    {"id":"antenna", "shape":"cylinder", "segments":12, "size":[0.042,0.34,0.042], "at":[0.34,1.738,0], "rotation":[0,0,-18], "color":"#19344F"},
+    {"id":"tip", "shape":"sphere", "size":[0.16,0.16,0.16], "at":[0.393,1.91,0], "color":"#FF713E"}
+  ]
+}
